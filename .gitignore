@@ -1,0 +1,6 @@
+backend/venv/
+__pycache__/
+*.pyc
+.env
+frontend/build/
+frontend/.dart_tool/
